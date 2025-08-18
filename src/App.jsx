@@ -109,14 +109,14 @@ function App() {
 
   return (
     <div
-      className={
+      className={`${
         bgMode === "gradient" ? "gradient-bg min-h-screen" : "min-h-screen"
-      }
+      } w-full`}
     >
       {bgMode === "particles" && <Particles />}
-      <Navbar />
 
       <main className="pt-20">
+        <Navbar />
         <Hero />
         <About />
         <Experience />
