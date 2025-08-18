@@ -21,12 +21,6 @@ export const Contact = () => (
             <Mail size={16} /> Email
           </a>
           <a
-            href="tel:+917045054597"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/15 text-white/90 hover:text-white hover:border-white/30 transition"
-          >
-            <Phone size={16} /> Call
-          </a>
-          <a
             href="https://www.linkedin.com/in/soham-amare-6abb31250/"
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/15 text-white/90 hover:text-white hover:border-white/30 transition"
           >

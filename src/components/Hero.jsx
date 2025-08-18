@@ -48,12 +48,6 @@ export const Hero = () => (
         >
           <Mail size={16} /> amaresoham@gmail.com
         </a>
-        <a
-          href="tel:+917045054597"
-          className="glass glow inline-flex items-center gap-2 px-4 py-2 rounded-full text-white/90 hover:text-white transition"
-        >
-          <Phone size={16} /> +91 7045054597
-        </a>
         {/* TODO: Replace # with actual profile links */}
         <a
           href="https://www.linkedin.com/in/soham-amare-6abb31250/"
