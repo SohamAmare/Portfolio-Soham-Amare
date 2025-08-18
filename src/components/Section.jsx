@@ -12,7 +12,7 @@ export const Section = ({ id, title, icon: Icon, children }) => (
       className="text-2xl md:text-3xl font-semibold flex items-center gap-3 mb-8"
       style={{ color: "var(--txt)" }}
     >
-      {Icon && <Icon className="text-[var(--accent-2)]" />} {title}
+      {Icon && <Icon className="text-[var(--accent)]" />} {title}
     </motion.h2>
     {children}
   </section>

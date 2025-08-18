@@ -73,6 +73,7 @@ export const Hero = () => (
         <a
           href="#projects"
           className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[var(--accent)] text-black font-semibold hover:opacity-90 transition shadow"
+          // className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[var(--accent)] text-black font-semibold hover:opacity-90 transition shadow"
           style={{ boxShadow: "var(--shadow)" }}
         >
           View Projects <ArrowRight size={18} />
@@ -92,8 +93,7 @@ export const Hero = () => (
       </div>
 
       <div className="mt-12 animate-bounce text-white/60 text-sm flex items-center justify-center gap-2">
-        <Sparkles className="text-[var(--accent-2)]" size={20} /> Scroll for
-        more
+        <Sparkles className="text-[var(--accent)]" size={20} /> Scroll for more
       </div>
     </div>
   </section>

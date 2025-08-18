@@ -62,7 +62,7 @@ export const Contact = () => (
               placeholder="Let's build something great..."
             />
           </div>
-          <button className="w-full inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-[var(--accent-2)] text-black font-semibold hover:opacity-90 transition">
+          <button className="w-full inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-[var(--accent)] text-black font-semibold hover:opacity-90 transition">
             Send <ArrowRight size={16} />
           </button>
         </form>

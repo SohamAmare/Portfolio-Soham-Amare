@@ -22,7 +22,7 @@ export const Awards = () => (
         </p>
         <a
           href="https://drive.google.com/file/d/1EkHTG6cI85zk_nAA1jEo6xGCZHrHxZkh/view?usp=sharing"
-          className="inline-flex items-center gap-2 mt-3 text-[var(--accent-2)] hover:underline"
+          className="inline-flex items-center gap-2 mt-3 text-[var(--accent)] hover:underline"
         >
           <ExternalLink size={16} /> View
         </a>
@@ -44,7 +44,7 @@ export const Awards = () => (
         </p>
         <a
           href="https://drive.google.com/file/d/1SXWJ2rxeRjvK5oqtCLUq0ow6wm5kulcZ/view?usp=drive_link"
-          className="inline-flex items-center gap-2 mt-3 text-[var(--accent-2)] hover:underline"
+          className="inline-flex items-center gap-2 mt-3 text-[var(--accent)] hover:underline"
         >
           <ExternalLink size={16} /> View
         </a>

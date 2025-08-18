@@ -41,7 +41,7 @@ export const Navbar = () => {
             <a
               key={i.id}
               href={`#${i.id}`}
-              className="text-sm text-white/80 hover:text-[var(--accent-2)] transition-colors"
+              className="text-sm text-white/80 hover:text-[var(--accent)] transition-colors"
             >
               {i.label}
             </a>
@@ -50,6 +50,7 @@ export const Navbar = () => {
         <a
           href="#contact"
           className="md:inline-flex hidden items-center gap-2 px-4 py-2 rounded-full bg-[var(--accent)] text-black font-medium hover:opacity-90 transition shadow"
+          // className="md:inline-flex hidden items-center gap-2 px-4 py-2 rounded-full bg-[var(--accent)] text-black font-medium hover:opacity-90 transition shadow"
           style={{ boxShadow: "var(--shadow)" }}
         >
           Contact <ArrowRight size={16} />

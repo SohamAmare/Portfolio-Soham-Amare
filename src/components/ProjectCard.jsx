@@ -36,7 +36,7 @@ export const ProjectCard = ({
       </a>
       <a
         href={codeHref}
-        className="inline-flex items-center gap-2 px-3 py-2 rounded-full bg-[var(--accent-2)] text-black font-medium hover:opacity-90 transition"
+        className="inline-flex items-center gap-2 px-3 py-2 rounded-full bg-[var(--accent)] text-black font-medium hover:opacity-90 transition"
       >
         <Github size={16} /> GitHub
       </a>
